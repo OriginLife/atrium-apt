@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Mon, 21 Dec 2026 14:05:45 +0000
+Description: Atrium OS packages
+Label: Atrium OS
+Origin: Atrium OS
+Suite: stable
+MD5Sum:
+ 375c78b4a2a2d5151f3a807a07e7d58d             2823 main/binary-all/Packages
+ 44dd782e2cdb7fa8db4a1e7db6c3e170             1340 main/binary-all/Packages.gz
+ 375c78b4a2a2d5151f3a807a07e7d58d             2823 main/binary-amd64/Packages
+ 44dd782e2cdb7fa8db4a1e7db6c3e170             1340 main/binary-amd64/Packages.gz
+SHA1:
+ 71551bea96e68d2b492407de1620cdadb0fbf63e             2823 main/binary-all/Packages
+ e84a6301ac7161f9f075ae724ada7105d72015aa             1340 main/binary-all/Packages.gz
+ 71551bea96e68d2b492407de1620cdadb0fbf63e             2823 main/binary-amd64/Packages
+ e84a6301ac7161f9f075ae724ada7105d72015aa             1340 main/binary-amd64/Packages.gz
+SHA256:
+ e4ec6e71808bd80752818aa4581eb5c2da3b79a3d55ce62c9ce3241c7b0f11fa             2823 main/binary-all/Packages
+ 3cdca04178ba44ef42f6f9f89e539e5ed8f0aa0c189139fbd5296863bdbc71ad             1340 main/binary-all/Packages.gz
+ e4ec6e71808bd80752818aa4581eb5c2da3b79a3d55ce62c9ce3241c7b0f11fa             2823 main/binary-amd64/Packages
+ 3cdca04178ba44ef42f6f9f89e539e5ed8f0aa0c189139fbd5296863bdbc71ad             1340 main/binary-amd64/Packages.gz
+SHA512:
+ 9ffb392a4c8512bf8fb24601c2851ada66966f981398e1dd11a73243e3b856fbb0cdc9e37328adb5354eeb7dc6e1390b77838fbb99d6a78895be63cabc3c6382             2823 main/binary-all/Packages
+ 9333f044c69701d50969d73202e08a48934e03049bb0c1ccd6f9b25dc8fd6eb12261e5ddc097c0bf1194f65beea2fdc6b8bf6eb37e60cfbd0c548645ed26fe3a             1340 main/binary-all/Packages.gz
+ 9ffb392a4c8512bf8fb24601c2851ada66966f981398e1dd11a73243e3b856fbb0cdc9e37328adb5354eeb7dc6e1390b77838fbb99d6a78895be63cabc3c6382             2823 main/binary-amd64/Packages
+ 9333f044c69701d50969d73202e08a48934e03049bb0c1ccd6f9b25dc8fd6eb12261e5ddc097c0bf1194f65beea2fdc6b8bf6eb37e60cfbd0c548645ed26fe3a             1340 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ9fKN94FAJAGdDiNWISejkHR6T/AUCaykyOQAKCRCISejkHR6T
+/AzfAQCLrTmtO4ubKfX1BCgUNjMHcAUpkx/oM8XKiveAtbltxAD/YHBp+PF9i4tX
+uIyHal6eNqYBwui8SG9fxoO2nB3D+AE=
+=vXfJ
+-----END PGP SIGNATURE-----
