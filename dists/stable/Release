@@ -1,28 +1,28 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 14:05:45 +0000
+Date: Mon, 21 Dec 2026 19:50:44 +0000
 Description: Atrium OS packages
 Label: Atrium OS
 Origin: Atrium OS
 Suite: stable
 MD5Sum:
- 375c78b4a2a2d5151f3a807a07e7d58d             2823 main/binary-all/Packages
- 44dd782e2cdb7fa8db4a1e7db6c3e170             1340 main/binary-all/Packages.gz
- 375c78b4a2a2d5151f3a807a07e7d58d             2823 main/binary-amd64/Packages
- 44dd782e2cdb7fa8db4a1e7db6c3e170             1340 main/binary-amd64/Packages.gz
+ 7d9ea13dce630e0c998a9e0b61adddd1             5646 main/binary-all/Packages
+ 99c86b671cad6879e771b7f879f971a7             2101 main/binary-all/Packages.gz
+ 7d9ea13dce630e0c998a9e0b61adddd1             5646 main/binary-amd64/Packages
+ 99c86b671cad6879e771b7f879f971a7             2101 main/binary-amd64/Packages.gz
 SHA1:
- 71551bea96e68d2b492407de1620cdadb0fbf63e             2823 main/binary-all/Packages
- e84a6301ac7161f9f075ae724ada7105d72015aa             1340 main/binary-all/Packages.gz
- 71551bea96e68d2b492407de1620cdadb0fbf63e             2823 main/binary-amd64/Packages
- e84a6301ac7161f9f075ae724ada7105d72015aa             1340 main/binary-amd64/Packages.gz
+ 30e3126ab9e35fcc4572638583744f0b2aa2408c             5646 main/binary-all/Packages
+ 055e9331e1525356ddc1759f0e1b60820037140b             2101 main/binary-all/Packages.gz
+ 30e3126ab9e35fcc4572638583744f0b2aa2408c             5646 main/binary-amd64/Packages
+ 055e9331e1525356ddc1759f0e1b60820037140b             2101 main/binary-amd64/Packages.gz
 SHA256:
- e4ec6e71808bd80752818aa4581eb5c2da3b79a3d55ce62c9ce3241c7b0f11fa             2823 main/binary-all/Packages
- 3cdca04178ba44ef42f6f9f89e539e5ed8f0aa0c189139fbd5296863bdbc71ad             1340 main/binary-all/Packages.gz
- e4ec6e71808bd80752818aa4581eb5c2da3b79a3d55ce62c9ce3241c7b0f11fa             2823 main/binary-amd64/Packages
- 3cdca04178ba44ef42f6f9f89e539e5ed8f0aa0c189139fbd5296863bdbc71ad             1340 main/binary-amd64/Packages.gz
+ 696372f0f7a6f6331250defbb5327e6dd783c23a0b16254b55ec61b487788b5f             5646 main/binary-all/Packages
+ 62eb2402b7a18f9f346391f0501f2b917f88675328534fadc38b35f1932581e5             2101 main/binary-all/Packages.gz
+ 696372f0f7a6f6331250defbb5327e6dd783c23a0b16254b55ec61b487788b5f             5646 main/binary-amd64/Packages
+ 62eb2402b7a18f9f346391f0501f2b917f88675328534fadc38b35f1932581e5             2101 main/binary-amd64/Packages.gz
 SHA512:
- 9ffb392a4c8512bf8fb24601c2851ada66966f981398e1dd11a73243e3b856fbb0cdc9e37328adb5354eeb7dc6e1390b77838fbb99d6a78895be63cabc3c6382             2823 main/binary-all/Packages
- 9333f044c69701d50969d73202e08a48934e03049bb0c1ccd6f9b25dc8fd6eb12261e5ddc097c0bf1194f65beea2fdc6b8bf6eb37e60cfbd0c548645ed26fe3a             1340 main/binary-all/Packages.gz
- 9ffb392a4c8512bf8fb24601c2851ada66966f981398e1dd11a73243e3b856fbb0cdc9e37328adb5354eeb7dc6e1390b77838fbb99d6a78895be63cabc3c6382             2823 main/binary-amd64/Packages
- 9333f044c69701d50969d73202e08a48934e03049bb0c1ccd6f9b25dc8fd6eb12261e5ddc097c0bf1194f65beea2fdc6b8bf6eb37e60cfbd0c548645ed26fe3a             1340 main/binary-amd64/Packages.gz
+ 5f52faaeb406364f43af7eb76cd05660d1d18a75dfc411fb25f2f24a81e6278cb01760acbf835addcf45be0565fe4abbf9bcc00a256a51ef78456c1be6a15a2a             5646 main/binary-all/Packages
+ be034c09e76ea79265e73044a8869af232fe41a7bff5dcc541017a26178fa057545883f49aa74fb48d954a50acd1c7e143275ca3369971b1693723f25b3fbb99             2101 main/binary-all/Packages.gz
+ 5f52faaeb406364f43af7eb76cd05660d1d18a75dfc411fb25f2f24a81e6278cb01760acbf835addcf45be0565fe4abbf9bcc00a256a51ef78456c1be6a15a2a             5646 main/binary-amd64/Packages
+ be034c09e76ea79265e73044a8869af232fe41a7bff5dcc541017a26178fa057545883f49aa74fb48d954a50acd1c7e143275ca3369971b1693723f25b3fbb99             2101 main/binary-amd64/Packages.gz
