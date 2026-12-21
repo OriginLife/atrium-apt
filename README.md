@@ -1,4 +1,6 @@
-# atrium-apt
+# atrium-apt (beta)
+
+> **Beta.** This is the starting point for Atrium OS updates. Packages here are early and will change as Atrium grows.
 
 Apt repository for Atrium OS's own packages (branding, desktop theme, boot theme).
 Ubuntu's packages still come from Ubuntu; this repo only carries the `atrium-*` packages.
