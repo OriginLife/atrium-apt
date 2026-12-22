@@ -5,6 +5,12 @@
 Apt repository for Atrium OS's own packages (branding, desktop theme, boot theme).
 Ubuntu's packages still come from Ubuntu; this repo only carries the `atrium-*` packages.
 
+## System requirements
+
+**Minimum:** 64-bit Intel or AMD CPU, 2 GB RAM, 16 GB storage, 4 GB USB stick. UEFI or BIOS, with Secure Boot turned off.
+
+**Recommended:** 4 GB RAM (8 GB for Steam), 32 GB+ storage, a GPU with working 3D for Magic Lamp and the water animations.
+
 Atrium OS systems read it from `/etc/apt/sources.list.d/atrium.sources`:
 
 ```
