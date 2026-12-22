@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 19:50:44 +0000
+Date: Tue, 22 Dec 2026 02:39:53 +0000
 Description: Atrium OS packages
 Label: Atrium OS
 Origin: Atrium OS
 Suite: stable
 MD5Sum:
- 7d9ea13dce630e0c998a9e0b61adddd1             5646 main/binary-all/Packages
- 99c86b671cad6879e771b7f879f971a7             2101 main/binary-all/Packages.gz
- 7d9ea13dce630e0c998a9e0b61adddd1             5646 main/binary-amd64/Packages
- 99c86b671cad6879e771b7f879f971a7             2101 main/binary-amd64/Packages.gz
+ 78cbae89eeba70367cf2d03686aa646b             8616 main/binary-all/Packages
+ 8a10799de96f6263aca883f8c2fa64fa             2973 main/binary-all/Packages.gz
+ 78cbae89eeba70367cf2d03686aa646b             8616 main/binary-amd64/Packages
+ 8a10799de96f6263aca883f8c2fa64fa             2973 main/binary-amd64/Packages.gz
 SHA1:
- 30e3126ab9e35fcc4572638583744f0b2aa2408c             5646 main/binary-all/Packages
- 055e9331e1525356ddc1759f0e1b60820037140b             2101 main/binary-all/Packages.gz
- 30e3126ab9e35fcc4572638583744f0b2aa2408c             5646 main/binary-amd64/Packages
- 055e9331e1525356ddc1759f0e1b60820037140b             2101 main/binary-amd64/Packages.gz
+ e1f2233d4a7dcd8d985168099b83d3fcc4b40210             8616 main/binary-all/Packages
+ f53b6d363d189a3b8ae7b33b4e7e599d97ee94f2             2973 main/binary-all/Packages.gz
+ e1f2233d4a7dcd8d985168099b83d3fcc4b40210             8616 main/binary-amd64/Packages
+ f53b6d363d189a3b8ae7b33b4e7e599d97ee94f2             2973 main/binary-amd64/Packages.gz
 SHA256:
- 696372f0f7a6f6331250defbb5327e6dd783c23a0b16254b55ec61b487788b5f             5646 main/binary-all/Packages
- 62eb2402b7a18f9f346391f0501f2b917f88675328534fadc38b35f1932581e5             2101 main/binary-all/Packages.gz
- 696372f0f7a6f6331250defbb5327e6dd783c23a0b16254b55ec61b487788b5f             5646 main/binary-amd64/Packages
- 62eb2402b7a18f9f346391f0501f2b917f88675328534fadc38b35f1932581e5             2101 main/binary-amd64/Packages.gz
+ c30e7d498374c55a38995682dc7b28522429a9d02d30f0f3d5b8a576874b1298             8616 main/binary-all/Packages
+ a4618975ab1cd0b001603a3521acf02a91a06a11f071c6c32a74517a621c0174             2973 main/binary-all/Packages.gz
+ c30e7d498374c55a38995682dc7b28522429a9d02d30f0f3d5b8a576874b1298             8616 main/binary-amd64/Packages
+ a4618975ab1cd0b001603a3521acf02a91a06a11f071c6c32a74517a621c0174             2973 main/binary-amd64/Packages.gz
 SHA512:
- 5f52faaeb406364f43af7eb76cd05660d1d18a75dfc411fb25f2f24a81e6278cb01760acbf835addcf45be0565fe4abbf9bcc00a256a51ef78456c1be6a15a2a             5646 main/binary-all/Packages
- be034c09e76ea79265e73044a8869af232fe41a7bff5dcc541017a26178fa057545883f49aa74fb48d954a50acd1c7e143275ca3369971b1693723f25b3fbb99             2101 main/binary-all/Packages.gz
- 5f52faaeb406364f43af7eb76cd05660d1d18a75dfc411fb25f2f24a81e6278cb01760acbf835addcf45be0565fe4abbf9bcc00a256a51ef78456c1be6a15a2a             5646 main/binary-amd64/Packages
- be034c09e76ea79265e73044a8869af232fe41a7bff5dcc541017a26178fa057545883f49aa74fb48d954a50acd1c7e143275ca3369971b1693723f25b3fbb99             2101 main/binary-amd64/Packages.gz
+ 35be0d9eeb222b6d70073c5ee2453302f14ff51efad63f53c9df789cd4ea5d4f340035362e6b6c61dd272515dd9589909cafd91c47c73544571b2417f3b2b1e6             8616 main/binary-all/Packages
+ 7b15b6ef3095430b9c1b832b86d7bdc6e8fcdb4756dce1fe09c06dac54340cc38a5cd476c17ec326e412ae18e9e06d873b00dd17a73e301befea7a77e0985909             2973 main/binary-all/Packages.gz
+ 35be0d9eeb222b6d70073c5ee2453302f14ff51efad63f53c9df789cd4ea5d4f340035362e6b6c61dd272515dd9589909cafd91c47c73544571b2417f3b2b1e6             8616 main/binary-amd64/Packages
+ 7b15b6ef3095430b9c1b832b86d7bdc6e8fcdb4756dce1fe09c06dac54340cc38a5cd476c17ec326e412ae18e9e06d873b00dd17a73e301befea7a77e0985909             2973 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQ9fKN94FAJAGdDiNWISejkHR6T/AUCaymDFAAKCRCISejkHR6T
-/IT8AQC1c+Fflab2lomkGa0yUqWxda1dO+/Q2Olw6bQfHoKGawD/VP/wIPmXhf9r
-ZPubFLr73bhr2jtP69R8dXyKEWl+igU=
-=xwVL
+iHUEARYKAB0WIQQ9fKN94FAJAGdDiNWISejkHR6T/AUCayni+QAKCRCISejkHR6T
+/L/bAP4ySkUzky54/IDU77ylXsAIdRPMWf/QMs9zinIx3ACrLgD+KVijqnCs0jK+
+VqRIwPDMg8wUy3908zQ+XawUKBNwiQA=
+=airN
 -----END PGP SIGNATURE-----

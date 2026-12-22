@@ -1,5 +1,14 @@
 # Atrium OS changelog
 
+## 0.2.6 (Dec 21, 2026): the full Atrium look
+- Every Appearance setting is now Atrium's own: Plasma style, window decoration with round 70s buttons, app style, fonts, icons and cursors.
+- Fonts: Quicksand for the interface, Comfortaa for window titles, Hack for code.
+- One-click updates: click the update icon in the tray, then Update All. No terminal and no password for updates. Installing new apps still asks for your password.
+- Fixed: Magic Lamp now drains windows into the panel right after an update, without logging out.
+- The new look turns on by itself after the update. If you picked another global theme, Atrium leaves yours alone.
+- This update downloads the Papirus icons (the base of the Atrium icons), so it takes longer than usual.
+- Credits: icons restyled from Papirus (GPL-3.0), cursors from KDE Breeze (GPL-2.0+), app style based on KvFlat by Tsu Jan (GPL-3.0+).
+
 ## 0.2.5 (Dec 21, 2026): water animations
 - Windows glide and fade in and out slowly.
 - Minimized windows drain into the panel (Magic Lamp).

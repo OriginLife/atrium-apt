@@ -30,6 +30,22 @@ SHA256: 85ad4344c3488fde7e84086bf42d141f662b5f84f71ebb87ccbebd3249845781
 SHA512: 3675e09def516d0a6b6a3326169f9504de4bbd249342140017b3312db9e47c68ff7ef9127a9401320b7934aba3b78e59b2ae269690eeef41ad4696e1304ff1f2
 Description: Atrium OS boot look: GRUB menu theme and Plymouth splash
 
+Package: atrium-boot-theme
+Architecture: all
+Version: 0.2.6
+Priority: optional
+Section: misc
+Maintainer: Atrium OS <atrium@localhost>
+Installed-Size: 4508
+Depends: plymouth, plymouth-label, grub-common
+Filename: pool/main/atrium-boot-theme_0.2.6_all.deb
+Size: 4215200
+MD5sum: 8a73fbf629da85a0d287eaef6c0a0039
+SHA1: 03428574bee9340e35c2f9a047c2a8c7afe1a2ab
+SHA256: 6137d1580c91ce50803328809156d747faf16bd37c3ea20bd7c8a80cb6b423d5
+SHA512: 3747b7ad1f89fa6ea29d10ff6a595b445cc66b7f39933e21e9ce7f62f8177527c9b0cfb42db586bf3ee10f063659d0a3504aae8810ccf4f0f530a0f58f7ca692
+Description: Atrium OS boot look: GRUB menu theme and Plymouth splash
+
 Package: atrium-branding
 Architecture: all
 Version: 0.2.3
@@ -66,6 +82,24 @@ Description: Atrium OS identity: name, release files, neofetch logo, live-sessio
  Keeps os-release, lsb-release and issue saying Atrium OS across base-files
  upgrades by diverting Ubuntu's copies to <file>.ubuntu.
 
+Package: atrium-branding
+Architecture: all
+Version: 0.2.6
+Priority: optional
+Section: misc
+Maintainer: Atrium OS <atrium@localhost>
+Installed-Size: 144
+Depends: base-files, neofetch
+Filename: pool/main/atrium-branding_0.2.6_all.deb
+Size: 6692
+MD5sum: a7d13513ead898474874ec95eef2cb6d
+SHA1: 80ce42a1bd86ce4ee6a28b882b74263fca15851d
+SHA256: b5f7c936ed1fb5cd1670970fa9a627f4f71a19521e2fcadad0d63ba6ebc313e4
+SHA512: 5efb40d6492d795d5dbddedee29d083ce0e4a40e677fc6fa1d8068ed41f530f62d59cfc0daa1e823b181789af9d7e1f835f317c177065119f2aafc6aa31d0a6c
+Description: Atrium OS identity: name, release files, neofetch logo, live-session tweaks
+ Keeps os-release, lsb-release and issue saying Atrium OS across base-files
+ upgrades by diverting Ubuntu's copies to <file>.ubuntu.
+
 Package: atrium-desktop-theme
 Architecture: all
 Version: 0.2.3
@@ -97,6 +131,22 @@ SHA1: 86ff6ecfa1075cdcba1b8c0e3f83d592a196abe8
 SHA256: b532580f34f47247e7d2f84f872d3e77f65868d12910782de8c09b485209c9a5
 SHA512: 312613873fece0b6d84ec25db491bf4505da071b2260b59f273dfffc4a0c99ee2edfabcdac1166bc5571612d85d2f8d52336a743fb878f8b75b35b4d6df357d1
 Description: Atrium OS desktop look: wallpaper, AtriumSunset colors, Plasma layout, SDDM and Konsole theme
+
+Package: atrium-desktop-theme
+Architecture: all
+Version: 0.2.6
+Priority: optional
+Section: misc
+Maintainer: Atrium OS <atrium@localhost>
+Installed-Size: 28580
+Depends: plasma-desktop, sddm-theme-breeze, konsole, kwin-x11, papirus-icon-theme, qt5-style-kvantum, fonts-quicksand, fonts-comfortaa, fonts-hack, qdbus-qt5
+Filename: pool/main/atrium-desktop-theme_0.2.6_all.deb
+Size: 11111468
+MD5sum: 2fb8973761c7537b930b0e0825b150a0
+SHA1: 066d9a52268efe77ffebcb2576a678ae9393d1a3
+SHA256: 1884aa6b3a0d5e7f10e711925cd9e0a8878ec19addee3ae2dba3bfb47d4e9417
+SHA512: 27a3f22a163a734711f4fdc964f95ba20028ce9f3b99b53dd759829c84f2007cfb04859c0539e5e003ed11ec3b79b2dbbf5dd1d568d1e72d0a4bf097ebb17e79
+Description: Atrium OS desktop look: wallpaper, colors, Plasma style, window decoration, app style, fonts, icons, cursors, SDDM and Konsole theme
 
 Package: atrium-desktop
 Architecture: all
@@ -130,6 +180,24 @@ MD5sum: 858d14ff433617ab50fa26b5b6149dbf
 SHA1: 203334dcbc02c4e75dc42a3babaeb29f782283b4
 SHA256: 14b321c823cca4384f4b8f4c6be17cc7af286d43eb642806b7e9cf40b345a486
 SHA512: 29ddf8a5db0ae896b5932a20be8dacbd317b9ec42e45d693bc02525f2b378d97ff8e2d3b0d95981015c65209f0fe24c69b33a9ada7b4556d2c4c4c4ef63cec08
+Description: Atrium OS (metapackage)
+ New Atrium pieces get added here as dependencies, so updating this package
+ brings them in.
+
+Package: atrium-desktop
+Architecture: all
+Version: 0.2.6
+Priority: optional
+Section: misc
+Maintainer: Atrium OS <atrium@localhost>
+Installed-Size: 24
+Depends: atrium-branding (>= 0.2.6), atrium-desktop-theme (>= 0.2.6), atrium-boot-theme (>= 0.2.6)
+Filename: pool/main/atrium-desktop_0.2.6_all.deb
+Size: 746
+MD5sum: 7e7d1a4643d1daad8a6c5e8d54c552cb
+SHA1: e1b67014f0f5e32ff81cf2425715ccc67a544749
+SHA256: 63e2536681463a313adf7367fa56f7dac21c434997d7c2ff1aac8cda95cfb69c
+SHA512: 56c6063e825b90f8799d8923794961fa15917deba89e3f90ff5199ad390876d31aa6361a6a6a97a39f02e192ad5cc20d87d79b9114ad9b7937bfc20208cc208b
 Description: Atrium OS (metapackage)
  New Atrium pieces get added here as dependencies, so updating this package
  brings them in.
